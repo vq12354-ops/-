@@ -1,0 +1,8 @@
+{
+  "name": "برق للتوصيل ",
+  "description": "تطبيق توصيل متكامل يربط بين المطعم والزبون والسايق مع تتبع مباشر للطلبات وتنبيهات فورية لجميع الأطراف.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
